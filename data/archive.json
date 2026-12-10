@@ -54,6 +54,32 @@
       "checked": "2026-11-05",
       "added": "2026-11-05",
       "archived": "2026-11-21"
+    },
+    {
+      "id": "nsfas",
+      "title": "NSFAS bursary",
+      "type": "Bursary",
+      "cat": [
+        "study"
+      ],
+      "who": [
+        "learner",
+        "student"
+      ],
+      "by": "National Student Financial Aid Scheme",
+      "elig": "South Africans from households earning R350 000 or less a year, at public universities and TVET colleges.",
+      "get": "Tuition, accommodation, transport and learning materials.",
+      "close": "2026-10-31",
+      "diff": "Medium",
+      "conf": "High",
+      "next": "The 2027 cycle closed on 31 October 2026 with no extensions. Watch nsfas.org.za for funding outcomes. The next cycle has opened in September in recent years.",
+      "step": "Gather ID, household income proof and the consent form before the next window opens.",
+      "link": "https://www.nsfas.org.za",
+      "checked": "2026-11-26",
+      "added": "2026-11-05",
+      "source": "https://www.gov.za/news/media-statements/nsfas-records-over-1-million-applications-2027-funding-cycle-board-joins",
+      "note": "Check your status only on nsfas.org.za or the official NSFAS app. Ignore social media posts that ask for money or your password.",
+      "archived": "2026-12-10"
     }
   ]
 }

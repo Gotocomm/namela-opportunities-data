@@ -1,5 +1,5 @@
 {
-  "scanned": "2026-11-30",
+  "scanned": "2026-12-10",
   "items": [
     {
       "id": "funza-returning",
@@ -24,7 +24,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-10",
       "added": "2026-11-05"
     },
     {
@@ -50,7 +50,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-10",
       "added": "2026-11-05"
     },
     {
@@ -92,18 +92,18 @@
         "jobseeker"
       ],
       "by": "National Youth Development Agency",
-      "elig": "South African citizens aged 18 to 35 with a youth-owned business or co-operative, from idea stage to growth.",
-      "get": "Non-repayable grants from R1 000 to R200 000 (up to R250 000 in total for agriculture and technology co-operatives), plus mentorship.",
+      "elig": "South African citizens and residents aged 18 to 35 with a youth-owned business or co-operative. Apply at least three months before you turn 35.",
+      "get": "Non-repayable grants with a lifetime limit of R200 000 (R250 000 for agriculture and technology projects), plus support such as mentorship where needed.",
       "rolling": true,
       "diff": "Medium",
       "conf": "High",
-      "needs": "ID, business plan, CIPC registration for formal businesses, a two-year commitment to NYDA mentorship.",
+      "needs": "All required documents, proof that you attended a business management training course, a 10-minute business pitch and an NYDA check of your business. NYDA also runs a credit check.",
       "step": "Register on the NYDA online portal or visit a branch. Call centre: 0800 52 52 52.",
-      "link": "https://www.nyda.gov.za",
+      "link": "https://www.nyda.gov.za/Products-Services/NYDA-Grant-Programme.html",
       "tags": [
         "value"
       ],
-      "checked": "2026-11-21",
+      "checked": "2026-12-10",
       "added": "2026-11-05",
       "note": "NYDA does not charge a fee to apply. Ignore anyone offering to guarantee approval for money."
     },
@@ -118,17 +118,17 @@
         "business"
       ],
       "by": "National Youth Development Agency",
-      "elig": "Young entrepreneurs aged 18 to 35.",
-      "get": "Business services worth R6 600 to R19 800 from an NYDA-accredited provider, such as bookkeeping, a business plan or marketing.",
+      "elig": "South African citizens or permanent residents aged 18 to 35 with a business that is 100% youth owned and operates in South Africa.",
+      "get": "Up to two vouchers worth R6 600 to R19 800 each for services from an NYDA-approved provider, such as bookkeeping, a business plan, a website or marketing. There is no fee.",
       "rolling": true,
       "diff": "Low",
       "conf": "High",
       "step": "Ask for the voucher programme when you register on the NYDA portal or at a branch.",
-      "link": "https://www.nyda.gov.za",
+      "link": "https://www.nyda.gov.za/Products-Services/NYDA-Voucher-Programme.html",
       "tags": [
         "gem"
       ],
-      "checked": "2026-11-21",
+      "checked": "2026-12-10",
       "added": "2026-11-05"
     },
     {
@@ -174,10 +174,10 @@
       "rolling": true,
       "diff": "Medium",
       "conf": "High",
-      "needs": "CIPC registration, tax compliance, bank statements, a business plan.",
-      "step": "Start with business development support at a SEDFA branch to strengthen your application, then apply on the SEDFA website.",
+      "needs": "CIPC registration, certified IDs of owners, three to six months of bank statements, latest financial statements, a quote, invoice or contract, and a SARS tax clearance certificate.",
+      "step": "Create a free OneSEDFA account on the SEDFA website, complete your business profile and check which programmes match you. Help line: 086 010 3703.",
       "link": "https://www.sedfa.org.za",
-      "checked": "2026-11-21",
+      "checked": "2026-12-10",
       "added": "2026-11-05"
     },
     {
@@ -202,7 +202,7 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-10",
       "added": "2026-11-05",
       "source": "https://www.sanews.gov.za/south-africa/how-apply-spaza-shop-funding-step-step-guide",
       "note": "Priority goes to owners aged 18 to 35, women and people with disabilities. Applying is free."
@@ -228,7 +228,7 @@
       "step": "Register on the CSD first; it is free. Then filter the eTender Portal by province and category, and check your municipality’s supply chain notices for smaller quotations.",
       "link": "https://www.etenders.gov.za",
       "note": "Most small contracts are quotations under R1 million advertised by municipalities and provincial departments, not national tenders.",
-      "checked": "2026-11-21",
+      "checked": "2026-12-10",
       "added": "2026-11-05"
     },
     {
@@ -251,12 +251,12 @@
       "diff": "High",
       "conf": "High",
       "step": "Browse the official catalogue, shortlist up to three programmes and check each programme’s own deadline and scholarship rules.",
-      "link": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
+      "link": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
       "note": "There is no single deadline; each programme sets its own. The date shown is typical.",
       "tags": [
         "value"
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-10",
       "added": "2026-11-05"
     },
     {
@@ -280,8 +280,8 @@
       "conf": "Medium",
       "step": "Watch stipendiumhungaricum.hu for the 2027/28 call. South Africa is on the partner list; check which study fields are offered to South Africans and who nominates them.",
       "link": "https://stipendiumhungaricum.hu",
-      "note": "The official site still showed only the 2026/27 call when we last checked. The 2026/27 deadline was 15 January 2026, so dates are based on that.",
-      "checked": "2026-11-29",
+      "note": "On 10 December 2026 the official site still showed only the 2026/27 call. The 2026/27 deadline was 15 January 2026, so dates are based on that.",
+      "checked": "2026-12-10",
       "added": "2026-11-05"
     },
     {
@@ -310,33 +310,8 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-10",
       "added": "2026-11-05"
-    },
-    {
-      "id": "nsfas",
-      "title": "NSFAS bursary",
-      "type": "Bursary",
-      "cat": [
-        "study"
-      ],
-      "who": [
-        "learner",
-        "student"
-      ],
-      "by": "National Student Financial Aid Scheme",
-      "elig": "South Africans from households earning R350 000 or less a year, at public universities and TVET colleges.",
-      "get": "Tuition, accommodation, transport and learning materials.",
-      "close": "2026-10-31",
-      "diff": "Medium",
-      "conf": "High",
-      "next": "The 2027 cycle closed on 31 October 2026 with no extensions. Watch nsfas.org.za for funding outcomes. The next cycle has opened in September in recent years.",
-      "step": "Gather ID, household income proof and the consent form before the next window opens.",
-      "link": "https://www.nsfas.org.za",
-      "checked": "2026-11-26",
-      "added": "2026-11-05",
-      "source": "https://www.gov.za/news/media-statements/nsfas-records-over-1-million-applications-2027-funding-cycle-board-joins",
-      "note": "Check your status only on nsfas.org.za or the official NSFAS app. Ignore social media posts that ask for money or your password."
     },
     {
       "id": "mandela-rhodes-2028",
@@ -362,8 +337,37 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-10",
       "added": "2026-11-26"
+    },
+    {
+      "id": "dsac-heritage-bursary",
+      "title": "DSAC Heritage Bursary 2027",
+      "type": "Bursary",
+      "cat": [
+        "study"
+      ],
+      "who": [
+        "learner",
+        "student"
+      ],
+      "by": "Department of Sport, Arts and Culture",
+      "elig": "South African citizens aged 40 or younger, studying full time in an approved heritage field, with at least 65% and a household income of R350 000 or less a year. Not for people in full-time jobs.",
+      "get": "Up to R110 000 a year: full tuition, prescribed books, a device up to R10 000, and where needed accommodation, meals and transport. Paid to the institution.",
+      "open": "2026-11-17",
+      "close": "2027-01-31",
+      "diff": "High",
+      "conf": "High",
+      "needs": "Certified copies less than three months old of your ID, Grade 12 results, academic record and provisional admission letter, plus proof of household income.",
+      "step": "Read the bursary guidelines to check your field is on the approved list, then register and apply on the DSAC online portal.",
+      "link": "https://dsacevents.dsac.gov.za/dsacHer_Burs_Herit/front_page.php",
+      "source": "https://dsacevents.dsac.gov.za/dsacHer_Burs_Herit/public/docs/bursHer_advert_2027.pdf",
+      "note": "Only 45 to 50 bursaries are awarded. Fields include archives, archaeology, history, museum management, library science and indigenous knowledge. No reply by 31 March 2027 means you were not selected.",
+      "tags": [
+        "gem"
+      ],
+      "checked": "2026-12-10",
+      "added": "2026-12-10"
     }
   ]
 }
