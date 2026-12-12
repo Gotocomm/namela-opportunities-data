@@ -1,5 +1,5 @@
 {
-  "scanned": "2026-12-11",
+  "scanned": "2026-12-12",
   "items": [
     {
       "id": "funza-returning",
@@ -24,7 +24,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "added": "2026-11-05"
     },
     {
@@ -50,7 +50,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "added": "2026-11-05"
     },
     {
@@ -98,12 +98,12 @@
       "diff": "Medium",
       "conf": "High",
       "needs": "All required documents, proof that you attended a business management training course, a 10-minute business pitch and an NYDA check of your business. NYDA also runs a credit check.",
-      "step": "Register on the NYDA online portal or visit a branch. Call centre: 0800 52 52 52.",
+      "step": "Register on the NYDA online portal or visit a branch. Call centre: 0800 58 58 58.",
       "link": "https://www.nyda.gov.za/Products-Services/NYDA-Grant-Programme.html",
       "tags": [
         "value"
       ],
-      "checked": "2026-12-10",
+      "checked": "2026-12-12",
       "added": "2026-11-05",
       "note": "NYDA does not charge a fee to apply. Ignore anyone offering to guarantee approval for money."
     },
@@ -123,12 +123,12 @@
       "rolling": true,
       "diff": "Low",
       "conf": "High",
-      "step": "Ask for the voucher programme when you register on the NYDA portal or at a branch.",
+      "step": "Ask for the voucher programme when you register on the NYDA portal or at a branch. Call centre: 0800 58 58 58.",
       "link": "https://www.nyda.gov.za/Products-Services/NYDA-Voucher-Programme.html",
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-10",
+      "checked": "2026-12-12",
       "added": "2026-11-05"
     },
     {
@@ -228,7 +228,7 @@
       "step": "Register on the CSD first; it is free. Then filter the eTender Portal by province and category, and check your municipality’s supply chain notices for smaller quotations.",
       "link": "https://www.etenders.gov.za",
       "note": "Most small contracts are quotations under R1 million advertised by municipalities and provincial departments, not national tenders.",
-      "checked": "2026-12-10",
+      "checked": "2026-12-12",
       "added": "2026-11-05"
     },
     {
@@ -337,7 +337,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-10",
+      "checked": "2026-12-12",
       "added": "2026-11-26"
     },
     {
@@ -366,8 +366,35 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-10",
+      "checked": "2026-12-12",
       "added": "2026-12-10"
+    },
+    {
+      "id": "dgmt-funding",
+      "title": "DG Murray Trust funding for public benefit projects",
+      "type": "Grant",
+      "cat": [
+        "business"
+      ],
+      "who": [
+        "org"
+      ],
+      "by": "DG Murray Trust (DGMT)",
+      "elig": "Non-profit and public benefit organisations running projects in South Africa that address one of DGMT's focus areas. For-profit groups only if the project is a recognised public benefit activity.",
+      "get": "Grant funding for a project. DGMT does not fund bursaries for individuals, buildings, vehicles, conferences or the running costs of single schools.",
+      "open": "2027-02-01",
+      "close": "2027-05-31",
+      "diff": "High",
+      "conf": "High",
+      "needs": "A project proposal of no more than five pages, a budget on DGMT's template, NPO or PBO documents, and financial statements or annual reports.",
+      "step": "Read DGMT's funding page, then create an account on its grantee portal and download the templates. Applications open on 1 February 2027.",
+      "link": "https://dgmt.co.za/apply-for-funding/",
+      "note": "DGMT has three open windows a year. After this one, the next opens on 1 September 2027. Incomplete applications are not considered.",
+      "tags": [
+        "gem"
+      ],
+      "checked": "2026-12-12",
+      "added": "2026-12-12"
     }
   ]
 }
