@@ -1,5 +1,5 @@
 {
-  "scanned": "2026-12-12",
+  "scanned": "2026-12-13",
   "items": [
     {
       "id": "funza-returning",
@@ -24,8 +24,9 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-12",
-      "added": "2026-11-05"
+      "checked": "2026-12-13",
+      "added": "2026-11-05",
+      "source": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx"
     },
     {
       "id": "funza-new",
@@ -50,8 +51,9 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-12",
-      "added": "2026-11-05"
+      "checked": "2026-12-13",
+      "added": "2026-11-05",
+      "source": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx"
     },
     {
       "id": "emfuleni-bursary",
@@ -256,7 +258,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-13",
       "added": "2026-11-05"
     },
     {
@@ -306,11 +308,11 @@
       "conf": "Medium",
       "step": "Prepare transcripts and a statement of purpose now. Apply only on turkiyeburslari.gov.tr; no agents are authorised to apply for you.",
       "link": "https://www.turkiyeburslari.gov.tr",
-      "note": "Dates follow the official annual calendar. On 11 December 2026 the official site had not yet posted the 2027 call; the notice is usually posted in late December.",
+      "note": "Dates follow the official annual calendar. On 13 December 2026 the official site had not yet posted the 2027 call; the notice is usually posted in late December.",
       "tags": [
         "value"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-13",
       "added": "2026-11-05"
     },
     {
