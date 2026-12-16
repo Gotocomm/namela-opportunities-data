@@ -1,5 +1,5 @@
 {
-  "scanned": "2026-12-13",
+  "scanned": "2026-12-16",
   "items": [
     {
       "id": "funza-returning",
@@ -18,13 +18,13 @@
       "close": "2026-11-30",
       "diff": "Low",
       "conf": "High",
-      "step": "Log in at eservices.gov.za and complete the re-application before 30 November.",
+      "step": "The 2027 re-application window has closed. Log in at eservices.gov.za to check that yours was submitted, or call 0800 202 933 for help.",
       "link": "https://www.education.gov.za/Programmes/FunzaLushaka.aspx",
-      "note": "Closes on 30 November. New applicants have until 31 January 2027 (see the next listing). Call centre: 0800 202 933.",
+      "note": "Closed on 30 November 2026. New applicants have until 31 January 2027 (see the next listing).",
       "tags": [
         "value"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-16",
       "added": "2026-11-05",
       "source": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx"
     },
@@ -40,7 +40,7 @@
         "student"
       ],
       "by": "Department of Basic Education",
-      "elig": "South Africans studying or planning to study a BEd or PGCE at a public university, in priority teaching subjects.",
+      "elig": "South Africans under 30 who passed matric with a bachelor’s pass, or who meet university entry rules, and are studying or planning to study a BEd or PGCE at a public university in priority teaching subjects.",
       "get": "Full bursary for teacher training. You teach one year in a public school for each year funded.",
       "open": "2026-10-01",
       "close": "2027-01-31",
@@ -51,7 +51,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-16",
       "added": "2026-11-05",
       "source": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx"
     },
@@ -94,7 +94,7 @@
         "jobseeker"
       ],
       "by": "National Youth Development Agency",
-      "elig": "South African citizens and residents aged 18 to 35 with a youth-owned business or co-operative. Apply at least three months before you turn 35.",
+      "elig": "South African citizens and residents aged 18 to 35 with a youth-owned business or co-operative. Apply at least three months before you turn 35. Businesses with a turnover above R750 000 a year do not qualify (R1 million for co-operatives).",
       "get": "Non-repayable grants with a lifetime limit of R200 000 (R250 000 for agriculture and technology projects), plus support such as mentorship where needed.",
       "rolling": true,
       "diff": "Medium",
@@ -105,7 +105,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-16",
       "added": "2026-11-05",
       "note": "NYDA does not charge a fee to apply. Ignore anyone offering to guarantee approval for money."
     },
@@ -130,7 +130,7 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-16",
       "added": "2026-11-05"
     },
     {
@@ -156,7 +156,7 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-16",
       "added": "2026-11-05"
     },
     {
@@ -179,7 +179,7 @@
       "needs": "CIPC registration, certified IDs of owners, three to six months of bank statements, latest financial statements, a quote, invoice or contract, and a SARS tax clearance certificate.",
       "step": "Create a free OneSEDFA account on the SEDFA website, complete your business profile and check which programmes match you. Help line: 086 010 3703.",
       "link": "https://www.sedfa.org.za",
-      "checked": "2026-12-10",
+      "checked": "2026-12-16",
       "added": "2026-11-05"
     },
     {
@@ -193,7 +193,7 @@
         "business"
       ],
       "by": "Department of Small Business Development, through SEDFA and the National Empowerment Fund",
-      "elig": "South African-owned spaza shops and township retailers.",
+      "elig": "South African-owned spaza shops and township retailers that trade in a township or rural area and are run by the owner.",
       "get": "Up to R100 000 for stock, shop upgrades and business training. Funding above R50 000 is half grant and half loan.",
       "rolling": true,
       "diff": "Medium",
@@ -204,7 +204,7 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-10",
+      "checked": "2026-12-16",
       "added": "2026-11-05",
       "source": "https://www.sanews.gov.za/south-africa/how-apply-spaza-shop-funding-step-step-guide",
       "note": "Priority goes to owners aged 18 to 35, women and people with disabilities. Applying is free."
@@ -230,7 +230,7 @@
       "step": "Register on the CSD first; it is free. Then filter the eTender Portal by province and category, and check your municipality’s supply chain notices for smaller quotations.",
       "link": "https://www.etenders.gov.za",
       "note": "Most small contracts are quotations under R1 million advertised by municipalities and provincial departments, not national tenders.",
-      "checked": "2026-12-12",
+      "checked": "2026-12-16",
       "added": "2026-11-05"
     },
     {
@@ -252,13 +252,13 @@
       "closeText": "Most applications are due between October 2026 and January 2027",
       "diff": "High",
       "conf": "High",
-      "step": "Browse the official catalogue, shortlist up to three programmes and check each programme’s own deadline and scholarship rules.",
+      "step": "Browse the official catalogue, shortlist the programmes that suit you and check each programme’s own deadline and scholarship rules.",
       "link": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
       "note": "There is no single deadline; each programme sets its own. The date shown is typical.",
       "tags": [
         "value"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-16",
       "added": "2026-11-05"
     },
     {
@@ -274,17 +274,17 @@
         "student"
       ],
       "by": "Government of Hungary, administered by Tempus Public Foundation",
-      "elig": "Citizens of partner countries applying for bachelor’s, master’s or PhD study in Hungary.",
-      "get": "Free tuition, a monthly stipend, an accommodation contribution and medical insurance.",
-      "expected": true,
+      "elig": "Citizens of partner countries applying for bachelor’s, master’s or PhD study in Hungary. Your own country’s sending partner must nominate you.",
+      "get": "Free tuition, a monthly stipend, a dormitory place or accommodation contribution, and medical insurance. The stipend covers only part of your living costs.",
       "close": "2027-01-15",
       "diff": "High",
       "conf": "Medium",
-      "step": "Watch stipendiumhungaricum.hu for the 2027/28 call. South Africa is on the partner list; check which study fields are offered to South Africans and who nominates them.",
+      "step": "Email the DHET international scholarships office first to ask if it will nominate South Africans this year. Then apply online at apply.stipendiumhungaricum.hu before 15 January 2027.",
       "link": "https://stipendiumhungaricum.hu",
-      "note": "On 10 December 2026 the official site still showed only the 2026/27 call. The 2026/27 deadline was 15 January 2026, so dates are based on that.",
-      "checked": "2026-12-10",
-      "added": "2026-11-05"
+      "note": "Closes at 14:00 Central European Time on 15 January 2027. South Africa is on the official partner page, but we could not find it in the 2027/28 bachelor’s and master’s call, and DHET had not posted its 2027/28 notice. Confirm before you spend time on this.",
+      "checked": "2026-12-16",
+      "added": "2026-11-05",
+      "source": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
     },
     {
       "id": "turkiye",
@@ -308,11 +308,11 @@
       "conf": "Medium",
       "step": "Prepare transcripts and a statement of purpose now. Apply only on turkiyeburslari.gov.tr; no agents are authorised to apply for you.",
       "link": "https://www.turkiyeburslari.gov.tr",
-      "note": "Dates follow the official annual calendar. On 13 December 2026 the official site had not yet posted the 2027 call; the notice is usually posted in late December.",
+      "note": "Dates follow the official annual calendar. On 16 December 2026 the official site had not yet posted the 2027 call; the notice is usually posted in late December.",
       "tags": [
         "value"
       ],
-      "checked": "2026-12-13",
+      "checked": "2026-12-16",
       "added": "2026-11-05"
     },
     {
@@ -339,7 +339,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-16",
       "added": "2026-11-26"
     },
     {
@@ -368,7 +368,7 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-16",
       "added": "2026-12-10"
     },
     {
@@ -395,8 +395,91 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-16",
       "added": "2026-12-12"
+    },
+    {
+      "id": "dhet-japan-tmu-2027",
+      "title": "DHET Japan Scholarship 2027: Tokyo Metropolitan University",
+      "type": "Scholarship",
+      "cat": [
+        "abroad",
+        "study"
+      ],
+      "who": [
+        "student"
+      ],
+      "by": "Department of Higher Education and Training, with Tokyo Metropolitan University",
+      "elig": "South African citizens with a bachelor’s degree or NQF 7 qualification (for a master’s) or a master’s degree (for a PhD). You need a grade average of at least 2.30 out of 3.00 on the official GPA calculator and must be proficient in English.",
+      "get": "Full tuition, return flights, a monthly stipend for living costs, a settling-in allowance, medical insurance and visa costs. Two years for a master’s, three for a PhD.",
+      "close": "2027-01-08",
+      "diff": "High",
+      "conf": "High",
+      "needs": "ID, degree certificates, transcripts, GPA calculator, research proposal, university recommendation letter, proof of English, medical certificate and the DHET checklist. You need a valid passport by April 2027.",
+      "step": "Download the form and GPA calculator from the DHET page and check your score first. Then ask your university for the recommendation letter and email everything as PDFs.",
+      "link": "https://internationalscholarships.dhet.gov.za/index.php/scholarships/undergraduate-scholarships/373-japan-the-dhet-japan-scholarship-programme-tokyo-metropolitan-university-2027",
+      "note": "Late or incomplete applications are not considered. Studies start in October 2027. You sign a contract and must return to South Africa after your studies.",
+      "tags": [
+        "value",
+        "gem"
+      ],
+      "checked": "2026-12-16",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "mauritius-africa-2027",
+      "title": "Mauritius Africa Scholarship Scheme 2027",
+      "type": "Scholarship",
+      "cat": [
+        "abroad",
+        "study"
+      ],
+      "who": [
+        "learner",
+        "student"
+      ],
+      "by": "Government of Mauritius, through the Department of Higher Education and Training",
+      "elig": "South African citizens who have applied for full-time study at a public institution in Mauritius. Undergraduates must be over 18 and under 26 on 1 January 2028, with at least 60% for a degree. Postgraduates must be under 40. Health sciences are not supported.",
+      "get": "Tuition and study costs, a living allowance of 16 500 Mauritian rupees a month, return flights and free care at public hospitals in Mauritius.",
+      "close": "2027-02-01",
+      "diff": "High",
+      "conf": "High",
+      "needs": "Certified birth certificate, certified results and transcripts, medical certificate and passport page if you have one. Postgraduates also need a supervisor’s consent and a short research proposal.",
+      "step": "Apply for admission at a public university in Mauritius first. Then email the scholarship form and documents to DHET, not to the Government of Mauritius.",
+      "link": "https://www.internationalscholarships.dhet.gov.za/index.php/scholarships/undergraduate-scholarships/383-mauritius-mauritius-africa-scholarship-scheme-2027-intake",
+      "note": "1 February 2027 is the DHET deadline. Each institution has its own admission dates, and some close earlier, such as Université des Mascareignes on 22 January 2027.",
+      "tags": [
+        "value",
+        "gem"
+      ],
+      "checked": "2026-12-16",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "sedfa-trep",
+      "title": "Township and Rural Entrepreneurship Programme (TREP)",
+      "type": "Blended finance",
+      "cat": [
+        "business"
+      ],
+      "who": [
+        "business"
+      ],
+      "by": "Small Enterprise Development and Finance Agency (SEDFA)",
+      "elig": "CIPC-registered businesses and co-operatives that are 100% South African owned and operate in a township or rural area. At least one owner must help run the business. Not for businesses under debt review or liquidation.",
+      "get": "Funding that is part loan and part grant, plus business development support over three to six months. The loan part must be repaid.",
+      "rolling": true,
+      "diff": "Medium",
+      "conf": "Medium",
+      "needs": "CIPC documents, SARS registration, proof of address, a business bank account and six months of bank statements.",
+      "step": "Read the TREP page, gather your documents, then apply online through the SEDFA website and choose TREP. SEDFA branches and municipal economic development offices can help.",
+      "link": "https://www.sedfa.org.za/trep/",
+      "note": "The official page gives two different sets of amounts and grant shares, so we have left them out. Ask SEDFA to confirm the terms on 086 010 3703 before you sign. Women, youth and people with disabilities get priority.",
+      "tags": [
+        "gem"
+      ],
+      "checked": "2026-12-16",
+      "added": "2026-12-16"
     }
   ]
 }
