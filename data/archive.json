@@ -80,6 +80,33 @@
       "source": "https://www.gov.za/news/media-statements/nsfas-records-over-1-million-applications-2027-funding-cycle-board-joins",
       "note": "Check your status only on nsfas.org.za or the official NSFAS app. Ignore social media posts that ask for money or your password.",
       "archived": "2026-12-10"
+    },
+    {
+      "id": "hungaricum",
+      "title": "Stipendium Hungaricum 2027/28",
+      "type": "Scholarship",
+      "cat": [
+        "abroad",
+        "study"
+      ],
+      "who": [
+        "learner",
+        "student"
+      ],
+      "by": "Government of Hungary, administered by Tempus Public Foundation",
+      "elig": "Citizens of partner countries applying for bachelor’s, master’s or PhD study in Hungary. Your own country’s sending partner must nominate you.",
+      "get": "Free tuition, a monthly stipend, a dormitory place or accommodation contribution, and medical insurance. The stipend covers only part of your living costs.",
+      "close": "2027-01-15",
+      "diff": "High",
+      "conf": "Medium",
+      "step": "Do not apply for 2027/28 unless DHET confirms in writing that it will nominate South Africans. Watch the DHET international scholarships site for the next round.",
+      "link": "https://stipendiumhungaricum.hu",
+      "note": "Archived because South Africa is not on the list of eligible countries in the official 2027/28 calls for bachelor’s, master’s or PhD study. The programme’s general partner page still lists South Africa.",
+      "checked": "2026-12-16",
+      "added": "2026-11-05",
+      "source": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
+      "archived": "2026-12-17",
+      "next": "The 2026/27 round, which did accept South Africans, opened on 14 November 2025 and closed on 15 January 2026."
     }
   ]
 }

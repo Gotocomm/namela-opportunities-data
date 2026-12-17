@@ -1,5 +1,5 @@
 {
-  "scanned": "2026-12-16",
+  "scanned": "2026-12-17",
   "items": [
     {
       "id": "funza-returning",
@@ -18,13 +18,13 @@
       "close": "2026-11-30",
       "diff": "Low",
       "conf": "High",
-      "step": "The 2027 re-application window has closed. Log in at eservices.gov.za to check that yours was submitted, or call 0800 202 933 for help.",
+      "step": "The 2027 re-application window has closed. Log in at eservices.gov.za to check that yours was submitted, or call 012 357 3000 for help.",
       "link": "https://www.education.gov.za/Programmes/FunzaLushaka.aspx",
       "note": "Closed on 30 November 2026. New applicants have until 31 January 2027 (see the next listing).",
       "tags": [
         "value"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-11-05",
       "source": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx"
     },
@@ -51,7 +51,7 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-11-05",
       "source": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx"
     },
@@ -130,7 +130,7 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-11-05"
     },
     {
@@ -198,13 +198,13 @@
       "rolling": true,
       "diff": "Medium",
       "conf": "High",
-      "needs": "South African citizenship, a municipal trading permit or business licence, SARS registration (or within six months), ID, proof of address and a bank confirmation letter. CIPC registration is needed for funding above R80 000.",
+      "needs": "South African citizenship (by birth, or naturalised before 1994), a municipal trading permit or business licence, SARS registration (or within six months), ID, proof of address and a bank confirmation letter. CIPC registration is needed for funding above R80 000.",
       "step": "Sort out your trading permit with your municipality first, then apply online on the SEDFA SMME portal at systemsnew.sefa.org.za/SMMEPortal.",
       "link": "https://www.sedfa.org.za",
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-11-05",
       "source": "https://www.sanews.gov.za/south-africa/how-apply-spaza-shop-funding-step-step-guide",
       "note": "Priority goes to owners aged 18 to 35, women and people with disabilities. Applying is free."
@@ -258,33 +258,8 @@
       "tags": [
         "value"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-11-05"
-    },
-    {
-      "id": "hungaricum",
-      "title": "Stipendium Hungaricum 2027/28",
-      "type": "Scholarship",
-      "cat": [
-        "abroad",
-        "study"
-      ],
-      "who": [
-        "learner",
-        "student"
-      ],
-      "by": "Government of Hungary, administered by Tempus Public Foundation",
-      "elig": "Citizens of partner countries applying for bachelor’s, master’s or PhD study in Hungary. Your own country’s sending partner must nominate you.",
-      "get": "Free tuition, a monthly stipend, a dormitory place or accommodation contribution, and medical insurance. The stipend covers only part of your living costs.",
-      "close": "2027-01-15",
-      "diff": "High",
-      "conf": "Medium",
-      "step": "Email the DHET international scholarships office first to ask if it will nominate South Africans this year. Then apply online at apply.stipendiumhungaricum.hu before 15 January 2027.",
-      "link": "https://stipendiumhungaricum.hu",
-      "note": "Closes at 14:00 Central European Time on 15 January 2027. South Africa is on the official partner page, but we could not find it in the 2027/28 bachelor’s and master’s call, and DHET had not posted its 2027/28 notice. Confirm before you spend time on this.",
-      "checked": "2026-12-16",
-      "added": "2026-11-05",
-      "source": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
     },
     {
       "id": "turkiye",
@@ -368,7 +343,7 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-12-10"
     },
     {
@@ -395,7 +370,7 @@
       "tags": [
         "gem"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-12-12"
     },
     {
@@ -423,7 +398,7 @@
         "value",
         "gem"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-12-16"
     },
     {
@@ -452,7 +427,7 @@
         "value",
         "gem"
       ],
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "added": "2026-12-16"
     },
     {
@@ -480,6 +455,163 @@
       ],
       "checked": "2026-12-16",
       "added": "2026-12-16"
+    },
+    {
+      "id": "china-csc-2027",
+      "title": "Chinese Government Scholarship 2027/28",
+      "type": "Scholarship",
+      "cat": [
+        "study",
+        "abroad"
+      ],
+      "who": [
+        "learner",
+        "student"
+      ],
+      "by": "Government of China, with the Department of Higher Education and Training",
+      "elig": "South African citizens in good health with an average of at least 60%. Age limits: under 25 for undergraduate study, under 35 for a master’s and under 40 for a PhD. Undergraduate courses are taught in Chinese and need HSK Level 3.",
+      "get": "Tuition, free university accommodation or a subsidy, medical insurance and 2 500 to 3 500 yuan a month. DHET adds a return flight, a monthly top-up, a settling-in allowance and visa costs.",
+      "close": "2027-01-15",
+      "diff": "High",
+      "conf": "High",
+      "needs": "Passport, certified qualifications and transcripts, study plan, medical form, police clearance and a pre-admission document from the university. Postgraduates need two recommendation letters. Bachelor’s applicants need a CSCA test score.",
+      "step": "Request your police clearance and medical form now. Then apply at campuschina.org: choose Type A and agency number 7101. Send the printed form and documents to DHET.",
+      "link": "https://www.internationalscholarships.dhet.gov.za/index.php/scholarships/undergraduate-scholarships/384-china-chinese-government-scholarship-2027-28",
+      "note": "The DHET page gives 15 January 2027 as the deadline but also mentions 6 January 2027. Aim for 6 January to be safe, or confirm by email at chinaapplications@dhet.gov.za. You sign a contract and must return to South Africa after your studies.",
+      "tags": [
+        "value"
+      ],
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "sadc-essay-tertiary-2027",
+      "title": "SADC Essay Competition 2027: university and college students",
+      "type": "Competition",
+      "cat": [
+        "study"
+      ],
+      "who": [
+        "student"
+      ],
+      "by": "Southern African Development Community (SADC)",
+      "elig": "South African nationals registered at a recognised tertiary institution with a valid student card. Lecturers, tutors and staff of tertiary institutions or SADC may not enter.",
+      "get": "Cash prizes of US$2 000, US$1 500 and US$1 000 for the top three essays. The top 10 receive certificates.",
+      "close": "2027-01-31",
+      "diff": "High",
+      "conf": "High",
+      "needs": "Entry form, passport-sized photo, copies of your ID and student card, and a signed essay of 3 000 to 4 000 words.",
+      "step": "Download the entry form and topic from the DHET page. Email your entry to DHET, then send the signed hard copy by courier or hand delivery.",
+      "link": "https://www.internationalscholarships.dhet.gov.za/index.php/scholarships/undergraduate-scholarships/385-sadc-the-2027-southern-african-development-community-tertiary-institution-essay-competition",
+      "note": "The topic is which theory on regionalism best suits the SADC Founders. Essays written with AI are not allowed. Prize winners give SADC the rights to the essay.",
+      "tags": [
+        "gem"
+      ],
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "sadc-essay-school-2027",
+      "title": "SADC Essay Competition 2027: secondary school learners",
+      "type": "Competition",
+      "cat": [
+        "study"
+      ],
+      "who": [
+        "learner"
+      ],
+      "by": "Southern African Development Community (SADC), through education ministries",
+      "elig": "Secondary school learners in SADC countries, including South Africa. One essay per learner.",
+      "get": "National prizes of US$500, US$300 and US$200. Regional prizes of US$1 500, US$1 000 and US$750.",
+      "close": "2027-03-31",
+      "diff": "Medium",
+      "conf": "High",
+      "needs": "An essay of 900 to 1 000 words in English, with the full word count at the end.",
+      "step": "Read the brochure for the topic, then tell your principal you want to enter. Schools send entries to the education department. SADC does not accept essays sent directly by learners.",
+      "link": "https://www.sadc.int/competitions/sadc-secondary-school-essay-competition",
+      "source": "https://www.sadc.int/sites/default/files/2026-11/English%20Brochure%20-%20Secondary%20School%20Essay%20Competition%202027.pdf",
+      "note": "Entries must reach the national education department by 31 March 2027. Give your essay to your school well before then. The topic covers infrastructure, farming, critical minerals and industrialisation.",
+      "tags": [
+        "gem"
+      ],
+      "checked": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "sedfa-imbali-for-her",
+      "title": "Imbali for Her: funding for women-owned businesses",
+      "type": "Blended finance",
+      "cat": [
+        "business"
+      ],
+      "who": [
+        "business"
+      ],
+      "by": "Small Enterprise Development and Finance Agency (SEDFA)",
+      "elig": "Registered, tax-compliant businesses that are at least 51% owned by Black women, where the owner is a South African citizen. Open to all sectors and to urban, township and rural businesses.",
+      "get": "Up to R5 million as a mix of loan and grant. Interest is prime minus 3% a year, or prime minus 5% for women with disabilities. The loan part must be repaid.",
+      "rolling": true,
+      "diff": "Medium",
+      "conf": "Medium",
+      "step": "Get your business registration and tax compliance in order, then apply on the OneSEDFA portal through the programme page. Help line: 086 010 3703.",
+      "link": "https://www.sedfa.org.za/imbali-for-her/",
+      "note": "The official page gives no closing date and does not say how much of the money is a grant. Ask SEDFA for the exact terms before you sign.",
+      "tags": [
+        "value"
+      ],
+      "checked": "2026-12-17",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "sedfa-peo-pele",
+      "title": "Peo Pele Youth Fund",
+      "type": "Loan and support",
+      "cat": [
+        "business"
+      ],
+      "who": [
+        "business"
+      ],
+      "by": "Small Enterprise Development and Finance Agency (SEDFA)",
+      "elig": "Entrepreneurs aged 18 to 35 with a CIPC-registered business that is 100% South African owned and has at least one full-time employee. Youth owners must help run the business.",
+      "get": "Funding of R250 000 to R5 million, with business development support and mentorship.",
+      "rolling": true,
+      "diff": "High",
+      "conf": "Medium",
+      "needs": "CIPC registration, readiness to register with SARS and UIF, and a clear explanation of how you will use the money.",
+      "step": "Read the programme page to check you qualify, then register and apply on the OneSEDFA portal. Help line: 086 010 3703.",
+      "link": "https://www.sedfa.org.za/peo-pele/",
+      "note": "The official page gives no closing date and does not say whether the money is a loan or a grant. Assume you may have to repay it, and ask SEDFA for the terms before you sign.",
+      "tags": [
+        "value"
+      ],
+      "checked": "2026-12-16",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "knysna-bursary-2027",
+      "title": "Knysna Mayoral Bursary 2027",
+      "type": "Bursary",
+      "cat": [
+        "study"
+      ],
+      "who": [
+        "learner",
+        "student"
+      ],
+      "prov": "Western Cape",
+      "by": "Knysna Municipality",
+      "elig": "South African citizens living in the Greater Knysna municipal area who are in Grade 12 or will study full time in 2027 at an accredited university, college or TVET.",
+      "get": "Financial help towards studies in 2027. The advert does not state an amount.",
+      "close": "2027-01-29",
+      "diff": "Medium",
+      "conf": "High",
+      "needs": "CV and cover letter, Grade 12 results, 2027 acceptance letter, the institution’s bank details, latest results if already studying, certified ID copy and an affidavit of your parents’ combined income.",
+      "step": "Get the form from the municipal offices in Clyde Street, the Youth Offices or the municipal website. Hand it in with every document. Enquiries: 044 302 6355.",
+      "link": "https://www.knysna.gov.za/wp-content/uploads/2026/11/Mayoral-Bursary-Advert-2027.pdf",
+      "note": "Closes at 12:00 noon on 29 January 2027. Late or incomplete forms are not accepted.",
+      "checked": "2026-12-16",
+      "added": "2026-12-17"
     }
   ]
 }
